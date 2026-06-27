@@ -1,38 +1,94 @@
-# Hi 👋, I'm Parag Gautam
+# Hi there 👋, I'm Parag Gautam
 
-## AWS DevOps Engineer
+## AWS DevOps Engineer | Cloud & DevOps Enthusiast
 
-I am passionate about Cloud Computing, DevOps, Infrastructure Automation, and CI/CD.
+I'm an aspiring AWS DevOps Engineer with hands-on experience building cloud infrastructure, automating deployments, and implementing CI/CD pipelines. I enjoy solving infrastructure challenges and continuously learning modern DevOps practices.
 
-### 🚀 Skills
+---
 
-- AWS
+## 🚀 Technical Skills
+
+### ☁️ Cloud
+- AWS (EC2, VPC, IAM, S3, RDS, Route 53, CloudFormation, Lambda, EKS, CloudWatch)
+
+### ⚙️ DevOps
 - Docker
 - Kubernetes
 - Jenkins
+- GitHub Actions
 - Terraform
-- Git & GitHub
-- Linux
-- Bash
+- Ansible
 - Maven
 - SonarQube
-- Ansible
+- Nexus Repository
+- ArgoCD
+
+### 💻 Programming & Scripting
+- Java
+- Python
+- Bash
+- Shell Scripting
+
+### 📊 Monitoring
 - Prometheus
 - Grafana
+- Datadog
 
-### 📌 Projects
+### 🖥️ Operating System
+- Linux (Ubuntu)
 
-- Enterprise CI/CD Pipeline
-- AWS Infrastructure Automation
-- Real Estate Data Migration & Deployment
+---
 
-### 🌱 Currently Learning
+## 📂 Featured Projects
 
-- Kubernetes
-- GitOps (ArgoCD)
-- Advanced AWS Services
+### 🚀 Enterprise CI/CD Pipeline
 
-### 📫 Connect with me
+Implemented a production-style CI/CD pipeline using GitHub Actions.
 
-- LinkedIn: https://linkedin.com/in/parag-gautam1
-- Email: paraggautam123@gmail.com
+**Highlights**
+- Multi-environment deployment (Dev → QA → Production)
+- Docker containerization
+- SonarQube code quality checks
+- Nexus artifact management
+- Blue-Green deployment strategy
+- Infrastructure hosted on AWS
+- Self-hosted GitHub Actions Runner
+
+---
+
+### ☁️ Real Estate Data Migration & Deployment
+
+Migrated enterprise application workloads to AWS while improving deployment automation.
+
+**Highlights**
+- AWS infrastructure provisioning
+- Application migration
+- Deployment automation
+- Security best practices
+- Monitoring and logging
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Kubernetes
+- GitOps using ArgoCD
+- AWS Security Best Practices
+- Infrastructure as Code
+
+---
+
+## 📫 Connect With Me
+
+📧 Email: paraggautam123@gmail.com
+
+💼 LinkedIn:
+https://linkedin.com/in/parag-gautam1
+
+🐙 GitHub:
+https://github.com/ParagGautam001
+
+
+---
+
+### Thanks for visiting my profile! ⭐
