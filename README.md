@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋, I'm Parag Gautam
 
-<!--
-**ParagGautam001/ParagGautam001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AWS DevOps Engineer
 
-Here are some ideas to get you started:
+I am passionate about Cloud Computing, DevOps, Infrastructure Automation, and CI/CD.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills
+
+- AWS
+- Docker
+- Kubernetes
+- Jenkins
+- Terraform
+- Git & GitHub
+- Linux
+- Bash
+- Maven
+- SonarQube
+- Ansible
+- Prometheus
+- Grafana
+
+### 📌 Projects
+
+- Enterprise CI/CD Pipeline
+- AWS Infrastructure Automation
+- Real Estate Data Migration & Deployment
+
+### 🌱 Currently Learning
+
+- Kubernetes
+- GitOps (ArgoCD)
+- Advanced AWS Services
+
+### 📫 Connect with me
+
+- LinkedIn: https://linkedin.com/in/parag-gautam1
+- Email: paraggautam123@gmail.com
